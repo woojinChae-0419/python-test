@@ -3,8 +3,7 @@
 ========================================
 
 저장소 이름 : python-test
-GitHub URL  : https://github.com/<your-username>/python-test
-             ↑ <your-username> 부분을 본인 GitHub 계정으로 교체
+GitHub URL  : https://github.com/woojinChae-0419/python-test
 
 ========================================
   동작 영상
