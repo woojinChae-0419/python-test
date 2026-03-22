@@ -1,0 +1,30 @@
+========================================
+  GitHub Repository 정보
+========================================
+
+저장소 이름 : python-test
+GitHub URL  : https://github.com/<your-username>/python-test
+             ↑ <your-username> 부분을 본인 GitHub 계정으로 교체
+
+========================================
+  동작 영상
+========================================
+
+파일명 : demo_video.mp4  (또는 demo_video.gif)
+내용   : injector.py 실행 → MySQL 저장 → 브라우저 대시보드 실시간 확인
+
+영상 촬영 방법 (참고):
+  - OBS Studio 또는 SimpleScreenRecorder 사용
+  - 또는: sudo apt install ffmpeg
+    ffmpeg -video_size 1280x720 -framerate 30 -f x11grab -i :0.0 demo_video.mp4
+
+========================================
+  제출 체크리스트
+========================================
+
+[v] injector.py        - 가상 데이터 생성 및 MySQL 삽입 스크립트
+[v] monitor.php        - PHP 실시간 모니터링 대시보드
+[v] db_setup.sql       - DB 초기화 SQL
+[v] process.md         - 작업 내용 정리 + Mermaid 블록도
+[v] repo_info.txt      - 이 파일 (GitHub repo명 및 영상 정보)
+[ ] demo_video.mp4     - 동작 영상 (직접 촬영 후 추가)
